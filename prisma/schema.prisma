@@ -1,0 +1,43 @@
+// This is your Prisma schema file,
+// learn more about it in the docs: https://pris.ly/d/prisma-schema
+
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "sqlite"
+  url      = env("DATABASE_URL")
+}
+
+model User {
+  id        String   @id @default(uuid())
+  email     String   @unique
+  password  String
+  name      String?
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+  qrCode    QRCode?
+}
+
+model QRCode {
+  id          String   @id @default(uuid())
+  userId      String   @unique
+  uuid        String   @unique @default(uuid())
+  createdAt   DateTime @default(now())
+  updatedAt   DateTime @updatedAt
+  user        User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+  pageConfig  PageConfig?
+}
+
+model PageConfig {
+  id          String   @id @default(uuid())
+  qrCodeId    String   @unique
+  title       String   @default("My Page")
+  backgroundColor String @default("#ffffff")
+  components  String   // JSON string of components
+  createdAt   DateTime @default(now())
+  updatedAt   DateTime @updatedAt
+  qrCode      QRCode   @relation(fields: [qrCodeId], references: [id], onDelete: Cascade)
+}
+
