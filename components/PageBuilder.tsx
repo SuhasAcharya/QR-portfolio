@@ -211,6 +211,57 @@ function getContrastColor(hexcolor: string) {
   return yiq >= 128 ? "#000000" : "#ffffff";
 }
 
+function getSocialIcon(platform: string, size: number = 24) {
+  const iconSize = size;
+  switch (platform) {
+    case "Instagram":
+      return (
+        <svg width={iconSize} height={iconSize} viewBox="0 0 24 24" fill="currentColor">
+          <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/>
+        </svg>
+      );
+    case "Twitter":
+      return (
+        <svg width={iconSize} height={iconSize} viewBox="0 0 24 24" fill="currentColor">
+          <path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/>
+        </svg>
+      );
+    case "LinkedIn":
+      return (
+        <svg width={iconSize} height={iconSize} viewBox="0 0 24 24" fill="currentColor">
+          <path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/>
+        </svg>
+      );
+    case "GitHub":
+      return (
+        <svg width={iconSize} height={iconSize} viewBox="0 0 24 24" fill="currentColor">
+          <path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/>
+        </svg>
+      );
+    case "YouTube":
+      return (
+        <svg width={iconSize} height={iconSize} viewBox="0 0 24 24" fill="currentColor">
+          <path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/>
+        </svg>
+      );
+    case "Website":
+      return (
+        <svg width={iconSize} height={iconSize} viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
+          <circle cx="12" cy="12" r="10"/>
+          <line x1="2" y1="12" x2="22" y2="12"/>
+          <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/>
+        </svg>
+      );
+    default:
+      return (
+        <svg width={iconSize} height={iconSize} viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
+          <path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/>
+          <path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/>
+        </svg>
+      );
+  }
+}
+
 function SortableItem({
   component,
   onEdit,
@@ -267,7 +318,7 @@ function SortableItem({
         );
       case "video":
         return (
-          <div className="w-full aspect-video bg-black rounded-xl overflow-hidden flex items-center justify-center relative shadow-lg">
+          <div className="w-full aspect-video bg-black overflow-hidden flex items-center justify-center relative shadow-lg" style={{ borderRadius: component.props.borderRadius || "12px" }}>
              <div className="absolute inset-0 bg-cover bg-center opacity-40" style={{ backgroundImage: `url('https://img.youtube.com/vi/${(component.props.url || '').split('v=')[1]?.split('&')[0] || 'dQw4w9WgXcQ'}/0.jpg')` }} />
              <div className="w-12 h-12 bg-white/20 backdrop-blur-md rounded-full flex items-center justify-center relative z-10 border border-white/30">
                <div className="w-0 h-0 border-t-[8px] border-t-transparent border-l-[14px] border-l-white border-b-[8px] border-b-transparent ml-1" />
@@ -278,7 +329,11 @@ function SortableItem({
         return (
           <div className="space-y-2">
             {(component.props.items || []).map((item: any, i: number) => (
-              <div key={i} className="p-4 bg-white/10 backdrop-blur-sm rounded-xl border border-white/10 flex justify-between items-start gap-4" style={{ color: contrastColor }}>
+              <div key={i} className="p-4 backdrop-blur-sm border border-white/10 flex justify-between items-start gap-4" style={{ 
+                backgroundColor: component.props.backgroundColor || "rgba(255,255,255,0.1)", 
+                borderRadius: component.props.borderRadius || "12px",
+                color: component.props.color || contrastColor 
+              }}>
                  <div className="flex-1">
                     <p className="font-bold text-xs mb-1 uppercase tracking-wider opacity-80">Q: {item.q}</p>
                     <p className="text-[11px] opacity-60 line-clamp-2 leading-relaxed">{item.a}</p>
@@ -290,7 +345,10 @@ function SortableItem({
         );
       case "contact":
         return (
-          <div className="p-6 bg-white rounded-2xl shadow-xl space-y-4 border border-gray-100">
+          <div className="p-6 shadow-xl space-y-4 border border-gray-100" style={{ 
+            backgroundColor: component.props.backgroundColor || "#ffffff", 
+            borderRadius: component.props.borderRadius || "16px" 
+          }}>
              <div className="space-y-1.5">
                <div className="h-3 w-12 bg-gray-100 rounded-full" />
                <div className="h-10 bg-gray-50 rounded-xl border border-gray-100" />
@@ -299,14 +357,20 @@ function SortableItem({
                <div className="h-3 w-16 bg-gray-100 rounded-full" />
                <div className="h-20 bg-gray-50 rounded-xl border border-gray-100" />
              </div>
-             <button className="w-full py-3 bg-indigo-600 text-white rounded-xl text-xs font-black uppercase tracking-widest shadow-lg shadow-indigo-100">
+             <button className="w-full py-3 text-white rounded-xl text-xs font-black uppercase tracking-widest shadow-lg shadow-indigo-100" style={{ 
+               backgroundColor: component.props.buttonColor || "#4f46e5" 
+             }}>
                 {component.props.buttonText || "Send Message"}
              </button>
           </div>
         );
       case "map":
+        const mapHeight = component.props.height || "250";
         return (
-          <div className="w-full aspect-video bg-gray-100 rounded-2xl overflow-hidden relative border-4 border-white shadow-lg">
+          <div className="w-full bg-gray-100 overflow-hidden relative border-4 border-white shadow-lg" style={{ 
+            height: `${mapHeight}px`,
+            borderRadius: component.props.borderRadius || "16px" 
+          }}>
              <div className="absolute inset-0 bg-cover bg-center" style={{ backgroundImage: `url('https://images.unsplash.com/photo-1524661135-423995f22d0b?auto=format&fit=crop&q=80&w=800')` }} />
              <div className="absolute inset-0 bg-black/5" />
              <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2">
@@ -324,12 +388,17 @@ function SortableItem({
         return (
           <div className="flex flex-wrap justify-center gap-4 py-2">
             {(component.props.links || []).map((l: any, i: number) => {
-              const icons: Record<string, string> = {
-                Instagram: "📸", Twitter: "🐦", LinkedIn: "💼", GitHub: "💻", YouTube: "📺", Website: "🌐"
-              };
+              const iconSize = component.props.iconSize || "50";
+              const svgSize = Math.max(20, parseInt(iconSize) * 0.5);
               return (
-                <div key={i} className="w-12 h-12 bg-white/20 backdrop-blur-sm rounded-2xl flex items-center justify-center text-xl shadow-sm border border-white/20 transition-transform active:scale-90" style={{ color: contrastColor }}>
-                  {icons[l.platform] || "🔗"}
+                <div key={i} className="backdrop-blur-sm flex items-center justify-center shadow-sm border border-white/20 transition-transform active:scale-90" style={{ 
+                  width: `${iconSize}px`, 
+                  height: `${iconSize}px`,
+                  backgroundColor: component.props.backgroundColor || "rgba(255,255,255,0.2)", 
+                  borderRadius: component.props.borderRadius || "16px",
+                  color: contrastColor 
+                }}>
+                  {getSocialIcon(l.platform, svgSize)}
                 </div>
               );
             })}
@@ -580,8 +649,29 @@ export function PageBuilder({ initialConfig, onSave, saving }: PageBuilderProps)
       <div className="flex flex-1 overflow-hidden">
         <aside className="w-80 bg-white border-r border-gray-200 flex flex-col shrink-0 shadow-sm z-20">
           <div className="flex-1 overflow-y-auto p-6 space-y-8 custom-scrollbar">
+          <section>
+              <label className="text-[10px] font-black text-gray-400 uppercase tracking-[0.2em] mb-4 block">Quick Templates</label>
+              <div className="space-y-2 max-h-64 overflow-y-auto custom-scrollbar pr-1">
+                {TEMPLATES.map((template) => (
+                  <button
+                    key={template.name}
+                    onClick={() => applyTemplate(template)}
+                    className="w-full p-3 rounded-xl border border-gray-200 bg-white hover:border-indigo-300 hover:shadow-lg transition-all text-left group"
+                  >
+                    <div className="flex items-start gap-3">
+                      <div className="w-10 h-10 rounded-lg bg-gradient-to-br from-indigo-100 to-purple-100 flex items-center justify-center text-xl flex-shrink-0 group-hover:scale-110 transition-transform">
+                        {template.icon}
+                      </div>
+                      <div className="flex-1 min-w-0">
+                        <h4 className="text-xs font-black text-gray-900 mb-0.5">{template.name}</h4>
+                        <p className="text-[10px] text-gray-500 leading-tight">{template.description}</p>
+                      </div>
+                    </div>
+                  </button>
+                ))}
+              </div>
+            </section>
             <section className="space-y-4">
-              <label className="text-[10px] font-black text-gray-400 uppercase tracking-[0.2em] block">Canvas Styling</label>
               <div className="space-y-4">
                 <div className="space-y-2">
                   <span className="text-[10px] font-bold text-gray-400 uppercase">Background Type</span>
@@ -692,28 +782,7 @@ export function PageBuilder({ initialConfig, onSave, saving }: PageBuilderProps)
 
             <div className="h-px bg-gray-100" />
 
-            <section>
-              <label className="text-[10px] font-black text-gray-400 uppercase tracking-[0.2em] mb-4 block">Quick Templates</label>
-              <div className="space-y-2 max-h-64 overflow-y-auto custom-scrollbar pr-1">
-                {TEMPLATES.map((template) => (
-                  <button
-                    key={template.name}
-                    onClick={() => applyTemplate(template)}
-                    className="w-full p-3 rounded-xl border border-gray-200 bg-white hover:border-indigo-300 hover:shadow-lg transition-all text-left group"
-                  >
-                    <div className="flex items-start gap-3">
-                      <div className="w-10 h-10 rounded-lg bg-gradient-to-br from-indigo-100 to-purple-100 flex items-center justify-center text-xl flex-shrink-0 group-hover:scale-110 transition-transform">
-                        {template.icon}
-                      </div>
-                      <div className="flex-1 min-w-0">
-                        <h4 className="text-xs font-black text-gray-900 mb-0.5">{template.name}</h4>
-                        <p className="text-[10px] text-gray-500 leading-tight">{template.description}</p>
-                      </div>
-                    </div>
-                  </button>
-                ))}
-              </div>
-            </section>
+     
 
             <div className="h-px bg-gray-100" />
 
@@ -1029,28 +1098,46 @@ function ComponentEditor({ component, onSave, onClose }: { component: Component;
           ) : (
             <div className="space-y-6 animate-in slide-in-from-right-2 duration-200">
               {(component.type === "heading" || component.type === "text") && (
-                <div className="grid grid-cols-2 gap-4">
-                  <div className="space-y-2">
-                    <span className="text-xs font-bold text-gray-700">Alignment</span>
-                    <div className="flex bg-gray-50 p-1 rounded-xl">
-                      {["left", "center", "right"].map(a => (
-                        <button key={a} onClick={() => setProps({...props, align: a})} className={`flex-1 py-2 rounded-lg transition-all ${(props.align || "center") === a ? "bg-white shadow-sm text-indigo-600" : "text-gray-400"}`}>
-                          <div className="text-xs font-black uppercase tracking-tighter">{a[0]}</div>
-                        </button>
-                      ))}
+                <div className="space-y-6">
+                  <div className="grid grid-cols-2 gap-4">
+                    <div className="space-y-2">
+                      <span className="text-xs font-bold text-gray-700">Alignment</span>
+                      <div className="flex bg-gray-50 p-1 rounded-xl">
+                        {["left", "center", "right"].map(a => (
+                          <button key={a} onClick={() => setProps({...props, align: a})} className={`flex-1 py-2 rounded-lg transition-all ${(props.align || "center") === a ? "bg-white shadow-sm text-indigo-600" : "text-gray-400"}`}>
+                            <div className="text-xs font-black uppercase tracking-tighter">{a[0]}</div>
+                          </button>
+                        ))}
+                      </div>
                     </div>
-                  </div>
-                  {component.type === "heading" && (
                     <div className="space-y-2">
                       <span className="text-xs font-bold text-gray-700">Size</span>
-                      <select value={props.fontSize || "32px"} onChange={(e) => setProps({...props, fontSize: e.target.value})} className="w-full px-4 py-3 bg-gray-50 border-0 rounded-2xl text-sm font-medium focus:ring-2 focus:ring-indigo-500 outline-none">
-                        <option value="20px">Small</option>
-                        <option value="28px">Medium</option>
-                        <option value="36px">Large</option>
-                        <option value="48px">X-Large</option>
+                      <select value={props.fontSize || (component.type === "heading" ? "32px" : "16px")} onChange={(e) => setProps({...props, fontSize: e.target.value})} className="w-full px-4 py-3 bg-gray-50 border-0 rounded-2xl text-sm font-medium focus:ring-2 focus:ring-indigo-500 outline-none">
+                        {component.type === "heading" ? (
+                          <>
+                            <option value="20px">Small</option>
+                            <option value="28px">Medium</option>
+                            <option value="36px">Large</option>
+                            <option value="48px">X-Large</option>
+                          </>
+                        ) : (
+                          <>
+                            <option value="12px">Small</option>
+                            <option value="16px">Medium</option>
+                            <option value="18px">Large</option>
+                            <option value="20px">X-Large</option>
+                          </>
+                        )}
                       </select>
                     </div>
-                  )}
+                  </div>
+                  <div className="space-y-2">
+                    <span className="text-xs font-bold text-gray-700">Text Color</span>
+                    <div className="flex gap-3">
+                      <input type="color" value={props.color || "#000000"} onChange={(e) => setProps({...props, color: e.target.value})} className="w-10 h-10 rounded-xl overflow-hidden cursor-pointer" />
+                      <input type="text" value={props.color || "#000000"} onChange={(e) => setProps({...props, color: e.target.value})} className="flex-1 px-4 py-3 bg-gray-50 border-0 rounded-2xl text-xs font-mono" />
+                    </div>
+                  </div>
                 </div>
               )}
               {component.type === "spacer" && (
@@ -1079,15 +1166,6 @@ function ComponentEditor({ component, onSave, onClose }: { component: Component;
                    )}
                 </div>
               )}
-              {component.type === "button" && (
-                <div className="space-y-2">
-                  <span className="text-xs font-bold text-gray-700">Color</span>
-                  <div className="flex gap-3">
-                    <input type="color" value={props.backgroundColor || "#4f46e5"} onChange={(e) => setProps({...props, backgroundColor: e.target.value})} className="w-12 h-12 rounded-xl border-0 p-0 cursor-pointer overflow-hidden shadow-sm" />
-                    <input type="text" value={props.backgroundColor || "#4f46e5"} onChange={(e) => setProps({...props, backgroundColor: e.target.value})} className="flex-1 px-4 py-3 bg-gray-50 border-0 rounded-2xl text-sm font-mono font-bold" />
-                  </div>
-                </div>
-              )}
               {component.type === "image" && (
                 <div className="space-y-2">
                   <span className="text-xs font-bold text-gray-700">Border Radius</span>
@@ -1110,6 +1188,111 @@ function ComponentEditor({ component, onSave, onClose }: { component: Component;
                           <input type="text" value={props.color || "#e5e7eb"} onChange={(e) => setProps({...props, color: e.target.value})} className="flex-1 px-4 py-3 bg-gray-50 border-0 rounded-2xl text-xs font-mono" />
                         </div>
                    </div>
+                </div>
+              )}
+              {component.type === "video" && (
+                <div className="space-y-2">
+                  <span className="text-xs font-bold text-gray-700">Border Radius</span>
+                  <input type="text" value={props.borderRadius || "16px"} onChange={(e) => setProps({...props, borderRadius: e.target.value})} className="w-full px-4 py-3 bg-gray-50 border-0 rounded-2xl text-sm font-medium focus:ring-2 focus:ring-indigo-500 outline-none" placeholder="16px" />
+                </div>
+              )}
+              {component.type === "button" && (
+                <div className="space-y-6">
+                  <div className="space-y-2">
+                    <span className="text-xs font-bold text-gray-700">Background Color</span>
+                    <div className="flex gap-3">
+                      <input type="color" value={props.backgroundColor || "#4f46e5"} onChange={(e) => setProps({...props, backgroundColor: e.target.value})} className="w-12 h-12 rounded-xl border-0 p-0 cursor-pointer overflow-hidden shadow-sm" />
+                      <input type="text" value={props.backgroundColor || "#4f46e5"} onChange={(e) => setProps({...props, backgroundColor: e.target.value})} className="flex-1 px-4 py-3 bg-gray-50 border-0 rounded-2xl text-sm font-mono font-bold" />
+                    </div>
+                  </div>
+                  <div className="space-y-2">
+                    <span className="text-xs font-bold text-gray-700">Text Color</span>
+                    <div className="flex gap-3">
+                      <input type="color" value={props.color || "#ffffff"} onChange={(e) => setProps({...props, color: e.target.value})} className="w-12 h-12 rounded-xl border-0 p-0 cursor-pointer overflow-hidden shadow-sm" />
+                      <input type="text" value={props.color || "#ffffff"} onChange={(e) => setProps({...props, color: e.target.value})} className="flex-1 px-4 py-3 bg-gray-50 border-0 rounded-2xl text-sm font-mono font-bold" />
+                    </div>
+                  </div>
+                </div>
+              )}
+              {component.type === "faq" && (
+                <div className="space-y-6">
+                  <div className="space-y-2">
+                    <span className="text-xs font-bold text-gray-700">Background Color</span>
+                    <div className="flex gap-3">
+                      <input type="color" value={props.backgroundColor || "rgba(255,255,255,0.05)"} onChange={(e) => setProps({...props, backgroundColor: e.target.value})} className="w-10 h-10 rounded-xl overflow-hidden cursor-pointer" />
+                      <input type="text" value={props.backgroundColor || "rgba(255,255,255,0.05)"} onChange={(e) => setProps({...props, backgroundColor: e.target.value})} className="flex-1 px-4 py-3 bg-gray-50 border-0 rounded-2xl text-xs font-mono" />
+                    </div>
+                  </div>
+                  <div className="space-y-2">
+                    <span className="text-xs font-bold text-gray-700">Text Color</span>
+                    <div className="flex gap-3">
+                      <input type="color" value={props.color || "#000000"} onChange={(e) => setProps({...props, color: e.target.value})} className="w-10 h-10 rounded-xl overflow-hidden cursor-pointer" />
+                      <input type="text" value={props.color || "#000000"} onChange={(e) => setProps({...props, color: e.target.value})} className="flex-1 px-4 py-3 bg-gray-50 border-0 rounded-2xl text-xs font-mono" />
+                    </div>
+                  </div>
+                  <div className="space-y-2">
+                    <span className="text-xs font-bold text-gray-700">Border Radius</span>
+                    <input type="text" value={props.borderRadius || "16px"} onChange={(e) => setProps({...props, borderRadius: e.target.value})} className="w-full px-4 py-3 bg-gray-50 border-0 rounded-2xl text-sm font-medium focus:ring-2 focus:ring-indigo-500 outline-none" placeholder="16px" />
+                  </div>
+                </div>
+              )}
+              {component.type === "contact" && (
+                <div className="space-y-6">
+                  <div className="space-y-2">
+                    <span className="text-xs font-bold text-gray-700">Form Background</span>
+                    <div className="flex gap-3">
+                      <input type="color" value={props.backgroundColor || "#ffffff"} onChange={(e) => setProps({...props, backgroundColor: e.target.value})} className="w-10 h-10 rounded-xl overflow-hidden cursor-pointer" />
+                      <input type="text" value={props.backgroundColor || "#ffffff"} onChange={(e) => setProps({...props, backgroundColor: e.target.value})} className="flex-1 px-4 py-3 bg-gray-50 border-0 rounded-2xl text-xs font-mono" />
+                    </div>
+                  </div>
+                  <div className="space-y-2">
+                    <span className="text-xs font-bold text-gray-700">Button Color</span>
+                    <div className="flex gap-3">
+                      <input type="color" value={props.buttonColor || "#4f46e5"} onChange={(e) => setProps({...props, buttonColor: e.target.value})} className="w-10 h-10 rounded-xl overflow-hidden cursor-pointer" />
+                      <input type="text" value={props.buttonColor || "#4f46e5"} onChange={(e) => setProps({...props, buttonColor: e.target.value})} className="flex-1 px-4 py-3 bg-gray-50 border-0 rounded-2xl text-xs font-mono" />
+                    </div>
+                  </div>
+                  <div className="space-y-2">
+                    <span className="text-xs font-bold text-gray-700">Border Radius</span>
+                    <input type="text" value={props.borderRadius || "24px"} onChange={(e) => setProps({...props, borderRadius: e.target.value})} className="w-full px-4 py-3 bg-gray-50 border-0 rounded-2xl text-sm font-medium focus:ring-2 focus:ring-indigo-500 outline-none" placeholder="24px" />
+                  </div>
+                </div>
+              )}
+              {component.type === "map" && (
+                <div className="space-y-6">
+                  <div className="space-y-2">
+                    <span className="text-xs font-bold text-gray-700">Height</span>
+                    <div className="flex justify-between items-center">
+                      <input type="range" min="150" max="500" step="10" value={parseInt(props.height || "250")} onChange={(e) => setProps({...props, height: e.target.value})} className="flex-1 h-2 bg-gray-200 rounded-lg appearance-none cursor-pointer accent-indigo-600 mr-3" />
+                      <span className="text-[10px] font-mono font-bold text-indigo-600 bg-indigo-50 px-2 py-0.5 rounded-full">{props.height || "250"}px</span>
+                    </div>
+                  </div>
+                  <div className="space-y-2">
+                    <span className="text-xs font-bold text-gray-700">Border Radius</span>
+                    <input type="text" value={props.borderRadius || "24px"} onChange={(e) => setProps({...props, borderRadius: e.target.value})} className="w-full px-4 py-3 bg-gray-50 border-0 rounded-2xl text-sm font-medium focus:ring-2 focus:ring-indigo-500 outline-none" placeholder="24px" />
+                  </div>
+                </div>
+              )}
+              {component.type === "social" && (
+                <div className="space-y-6">
+                  <div className="space-y-2">
+                    <span className="text-xs font-bold text-gray-700">Icon Background</span>
+                    <div className="flex gap-3">
+                      <input type="color" value={props.backgroundColor || "rgba(255,255,255,0.1)"} onChange={(e) => setProps({...props, backgroundColor: e.target.value})} className="w-10 h-10 rounded-xl overflow-hidden cursor-pointer" />
+                      <input type="text" value={props.backgroundColor || "rgba(255,255,255,0.1)"} onChange={(e) => setProps({...props, backgroundColor: e.target.value})} className="flex-1 px-4 py-3 bg-gray-50 border-0 rounded-2xl text-xs font-mono" />
+                    </div>
+                  </div>
+                  <div className="space-y-2">
+                    <span className="text-xs font-bold text-gray-700">Icon Size</span>
+                    <div className="flex justify-between items-center">
+                      <input type="range" min="30" max="80" step="5" value={parseInt(props.iconSize || "50")} onChange={(e) => setProps({...props, iconSize: e.target.value})} className="flex-1 h-2 bg-gray-200 rounded-lg appearance-none cursor-pointer accent-indigo-600 mr-3" />
+                      <span className="text-[10px] font-mono font-bold text-indigo-600 bg-indigo-50 px-2 py-0.5 rounded-full">{props.iconSize || "50"}px</span>
+                    </div>
+                  </div>
+                  <div className="space-y-2">
+                    <span className="text-xs font-bold text-gray-700">Border Radius</span>
+                    <input type="text" value={props.borderRadius || "16px"} onChange={(e) => setProps({...props, borderRadius: e.target.value})} className="w-full px-4 py-3 bg-gray-50 border-0 rounded-2xl text-sm font-medium focus:ring-2 focus:ring-indigo-500 outline-none" placeholder="16px" />
+                  </div>
                 </div>
               )}
             </div>
