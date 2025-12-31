@@ -25,6 +25,9 @@ export default async function QRPage({ params }: PageProps) {
     <PageRenderer
       title={qrCode.pageConfig.title}
       backgroundColor={qrCode.pageConfig.backgroundColor}
+      secondaryColor={qrCode.pageConfig.secondaryColor || undefined}
+      backgroundType={(qrCode.pageConfig.backgroundType as "solid" | "gradient") || "solid"}
+      titleColor={qrCode.pageConfig.titleColor || undefined}
       components={components}
     />
   );

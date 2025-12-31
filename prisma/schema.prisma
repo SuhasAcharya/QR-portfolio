@@ -35,6 +35,9 @@ model PageConfig {
   qrCodeId    String   @unique
   title       String   @default("My Page")
   backgroundColor String @default("#ffffff")
+  secondaryColor  String? 
+  backgroundType  String   @default("solid")
+  titleColor      String?
   components  String   // JSON string of components
   createdAt   DateTime @default(now())
   updatedAt   DateTime @updatedAt
